@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-market-brief",
+  "provider": "Blockchain IQ",
+  "providerUrl": "https://www.blockchainiq.co",
+  "logo": "logo.svg",
+  "demo": {
+    "title": "run.sh",
+    "language": "bash",
+    "code": "BLOCKCHAINIQ_PRIVATE_KEY=0x... node scripts/run.mjs market-brief"
+  },
+  "setup": [
+    "Costs $0.01 USDC on Base per call via x402; no API key or subscription.",
+    "Inside Bankr the agent pays from its own wallet and confirms the amount first.",
+    "Outside Bankr, set BLOCKCHAINIQ_PRIVATE_KEY to a dedicated wallet with a little USDC on Base."
+  ],
+  "install": {
+    "type": "bankr",
+    "repoPath": "skills/blockchainiq-market-brief",
+    "command": "install the blockchainiq-market-brief skill from https://github.com/peeranky-alt/bankr-skills-blockchainiq/tree/main/skills/blockchainiq-market-brief"
+  }
+}

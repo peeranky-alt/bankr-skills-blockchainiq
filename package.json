@@ -1,0 +1,19 @@
+{
+  "name": "bankr-skills-blockchainiq",
+  "version": "1.0.0",
+  "description": "Bankr skills package for Blockchain IQ: market brief, event risk and pre-trade check, paid per call in USDC on Base via x402",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "demo": "node scripts/run.mjs market-brief",
+    "dry-run": "node scripts/run.mjs pre-trade-check --dry-run"
+  },
+  "keywords": ["bankr", "skills", "x402", "blockchainiq", "base", "usdc", "agent"],
+  "dependencies": {
+    "@x402/evm": "^2.28.0",
+    "@x402/fetch": "^2.28.0",
+    "viem": "^2.57.11"
+  }
+}
