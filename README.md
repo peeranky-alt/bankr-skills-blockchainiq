@@ -74,6 +74,15 @@ BLOCKCHAINIQ_PRIVATE_KEY=0x... node scripts/run.mjs pre-trade-check
 Expected output: the brief/verdict text, `Paid $0.01 USDC on Base via x402.`,
 and a `https://basescan.org/tx/...` settlement link.
 
+## Verified paid call
+
+Run on 2026-12-09: one $0.01 paid x402 call to `/brief` with the `peeranky`
+partner tag, settled in USDC on Base.
+
+- Settlement tx: [`0xeaae39d5d6076a07e8de02a55842814cc9c90a70a33a26a5f47e73b83d0943bd`](https://basescan.org/tx/0xeaae39d5d6076a07e8de02a55842814cc9c90a70a33a26a5f47e73b83d0943bd)
+- Blockchain IQ confirmed receipt of this entry on 2026-12-09, with the paid
+  call credited to the `peeranky` partner tag.
+
 ## How payment works
 
 1. The runner checks the skill's known list price against a per-call spend
